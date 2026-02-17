@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "vs_pcl", "vs_pcl\vs_pcl.vcxproj", "{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "opencloudpoint", "opencloudpoint\opencloudpoint.vcxproj", "{6128C7DD-6514-4B25-9F55-B58934922792}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Debug|x64.ActiveCfg = Debug|x64
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Debug|x64.Build.0 = Debug|x64
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Debug|x86.ActiveCfg = Debug|Win32
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Debug|x86.Build.0 = Debug|Win32
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Release|x64.ActiveCfg = Release|x64
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Release|x64.Build.0 = Release|x64
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Release|x86.ActiveCfg = Release|Win32
+		{AB1ECF8B-5203-4D64-8164-BF1B94A6B486}.Release|x86.Build.0 = Release|Win32
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Debug|x64.ActiveCfg = Debug|x64
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Debug|x64.Build.0 = Debug|x64
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Debug|x86.ActiveCfg = Debug|Win32
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Debug|x86.Build.0 = Debug|Win32
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Release|x64.ActiveCfg = Release|x64
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Release|x64.Build.0 = Release|x64
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Release|x86.ActiveCfg = Release|Win32
+		{6128C7DD-6514-4B25-9F55-B58934922792}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBF05AEF-3FCE-479C-A00C-419B7C6645FB}
+	EndGlobalSection
+EndGlobal
